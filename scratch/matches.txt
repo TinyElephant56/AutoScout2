@@ -1,0 +1,276 @@
+TRACKLET PAIR EVALUATION RESULTS
+================================================================================
+
+Pair 38-21:
+  Movement:    0.9838
+  Consistency: 0.8651
+  Distance:    0.4341
+  Direction:   0.8765
+  Overlap:     91 frames
+
+Pair 7-44:
+  Movement:    0.9620
+  Consistency: 0.7468
+  Distance:    0.6673
+  Direction:   0.9624
+  Overlap:     19 frames
+
+Pair 8-42:
+  Movement:    0.9583
+  Consistency: 0.7653
+  Distance:    0.4292
+  Direction:   0.7333
+  Overlap:     220 frames
+
+Pair 8-62:
+  Movement:    0.8425
+  Consistency: 0.7262
+  Distance:    0.4000
+  Direction:   0.9667
+  Overlap:     22 frames
+
+Pair 88-76:
+  Movement:    0.8534
+  Consistency: 0.7180
+  Distance:    0.6671
+  Direction:   0.6052
+  Overlap:     85 frames
+
+Pair 117-116:
+  Movement:    0.9008
+  Consistency: 0.4049
+  Distance:    0.6539
+  Direction:   0.9115
+  Overlap:     45 frames
+
+Pair 101-127:
+  Movement:    0.9873
+  Consistency: 0.8622
+  Distance:    0.4635
+  Direction:   0.8275
+  Overlap:     57 frames
+
+Pair 155-150:
+  Movement:    0.7534
+  Consistency: 0.6751
+  Distance:    0.6331
+  Direction:   0.6900
+  Overlap:     95 frames
+
+Pair 156-154:
+  Movement:    0.8473
+  Consistency: 0.3742
+  Distance:    0.6246
+  Direction:   0.6881
+  Overlap:     159 frames
+
+Pair 158-171:
+  Movement:    0.8771
+  Consistency: 0.7270
+  Distance:    0.4495
+  Direction:   0.9443
+  Overlap:     86 frames
+
+Pair 170-190:
+  Movement:    0.7448
+  Consistency: 0.6706
+  Distance:    0.5091
+  Direction:   0.8982
+  Overlap:     29 frames
+
+Pair 193-196:
+  Movement:    0.7854
+  Consistency: 0.8288
+  Distance:    0.6782
+  Direction:   0.7975
+  Overlap:     47 frames
+
+Pair 217-214:
+  Movement:    0.8832
+  Consistency: 0.5189
+  Distance:    0.6034
+  Direction:   0.7795
+  Overlap:     39 frames
+
+Pair 220-222:
+  Movement:    0.6572
+  Consistency: 0.7381
+  Distance:    0.5066
+  Direction:   0.6950
+  Overlap:     63 frames
+
+Pair 282-287:
+  Movement:    0.8683
+  Consistency: 0.7335
+  Distance:    0.5385
+  Direction:   0.6674
+  Overlap:     203 frames
+
+Pair 305-301:
+  Movement:    0.8311
+  Consistency: 0.6035
+  Distance:    0.6014
+  Direction:   0.7985
+  Overlap:     112 frames
+
+Pair 313-332:
+  Movement:    0.7858
+  Consistency: 0.8666
+  Distance:    0.5703
+  Direction:   0.9665
+  Overlap:     7 frames
+
+Pair 392-388:
+  Movement:    0.6988
+  Consistency: 0.7260
+  Distance:    0.5322
+  Direction:   0.8074
+  Overlap:     83 frames
+
+Pair 401-384:
+  Movement:    0.7138
+  Consistency: 0.7101
+  Distance:    0.6026
+  Direction:   0.8580
+  Overlap:     101 frames
+
+Pair 429-417:
+  Movement:    0.8661
+  Consistency: 0.5735
+  Distance:    0.6640
+  Direction:   0.6414
+  Overlap:     162 frames
+
+Pair 487-494:
+  Movement:    0.9411
+  Consistency: 0.4074
+  Distance:    0.7326
+  Direction:   0.7742
+  Overlap:     110 frames
+
+Pair 4-3:
+  Movement:    0.5119
+  Consistency: 0.9308
+  Distance:    0.1950
+  Direction:   0.6102
+  Overlap:     53 frames
+
+Pair 8-18:
+  Movement:    0.2949
+  Consistency: 0.1178
+  Distance:    0.4123
+  Direction:   0.5236
+  Overlap:     478 frames
+
+Pair 76-57:
+  Movement:    0.5428
+  Consistency: 0.7376
+  Distance:    0.0539
+  Direction:   0.5319
+  Overlap:     180 frames
+
+Pair 107-120:
+  Movement:    0.2898
+  Consistency: 0.9294
+  Distance:    0.1376
+  Direction:   0.4889
+  Overlap:     58 frames
+
+Pair 124-101:
+  Movement:    0.7153
+  Consistency: 0.6147
+  Distance:    0.0491
+  Direction:   0.5856
+  Overlap:     89 frames
+
+Pair 140-136:
+  Movement:    0.1913
+  Consistency: 0.5172
+  Distance:    0.3561
+  Direction:   0.2911
+  Overlap:     41 frames
+
+Pair 157-156:
+  Movement:    0.6201
+  Consistency: 0.7357
+  Distance:    0.1648
+  Direction:   0.5963
+  Overlap:     120 frames
+
+Pair 158-174:
+  Movement:    0.0502
+  Consistency: 0.6376
+  Distance:    0.0825
+  Direction:   0.4842
+  Overlap:     70 frames
+
+Pair 200-193:
+  Movement:    0.9088
+  Consistency: 0.3460
+  Distance:    0.2139
+  Direction:   0.5314
+  Overlap:     212 frames
+
+Pair 224-230:
+  Movement:    0.3340
+  Consistency: 0.6179
+  Distance:    0.0532
+  Direction:   0.5599
+  Overlap:     73 frames
+
+Pair 269-271:
+  Movement:    0.7694
+  Consistency: 0.8667
+  Distance:    0.0431
+  Direction:   0.5633
+  Overlap:     107 frames
+
+Pair 284-299:
+  Movement:    0.4697
+  Consistency: 0.9338
+  Distance:    0.0297
+  Direction:   0.6155
+  Overlap:     16 frames
+
+Pair 321-317:
+  Movement:    0.9214
+  Consistency: 0.8155
+  Distance:    0.0662
+  Direction:   0.5340
+  Overlap:     90 frames
+
+Pair 355-377:
+  Movement:    0.5744
+  Consistency: 0.3365
+  Distance:    0.0975
+  Direction:   0.5084
+  Overlap:     87 frames
+
+Pair 379-375:
+  Movement:    0.5492
+  Consistency: 0.8585
+  Distance:    0.0338
+  Direction:   0.5223
+  Overlap:     158 frames
+
+Pair 388-379:
+  Movement:    0.6030
+  Consistency: 0.3753
+  Distance:    0.1123
+  Direction:   0.2787
+  Overlap:     125 frames
+
+Pair 403-377:
+  Movement:    0.6123
+  Consistency: 0.8770
+  Distance:    0.1720
+  Direction:   0.5720
+  Overlap:     81 frames
+
+Pair 417-434:
+  Movement:    0.1713
+  Consistency: 0.7865
+  Distance:    0.1413
+  Direction:   0.5766
+  Overlap:     32 frames
+

@@ -241,7 +241,8 @@ class RobotDetector:
                     
                     # Calculate center point of bounding box
                     center_x = (x1 + x2) / 2
-                    center_y = (y1 + y2) / 2
+                    # center_y = (y1 + y2) / 2
+                    center_y = y2
                     
                     detection_data = {
                         'bbox': [float(x1), float(y1), float(x2), float(y2)],

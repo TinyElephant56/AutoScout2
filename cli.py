@@ -21,6 +21,7 @@ import load_env
 from autoscout.match_downloader import MatchDownloader
 from autoscout.detector import RobotDetector
 from autoscout.tracklets import TrackletGenerator
+from autoscout.kalman_tracklets import KalmanTrackletGenerator
 from autoscout.corner_calibration import CornerCalibrator
 from autoscout.utils import setup_logging, validate_match_key
 
@@ -37,6 +38,8 @@ Examples:
   %(prog)s --detections --video --live --key 2025cave_f1m1
   %(prog)s --tracklets --live --key 2025cave_f1m1
   %(prog)s --tracklets --video --key 2025cave_f1m1
+  %(prog)s --kalman-tracklets --live --key 2025cave_f1m1
+  %(prog)s --kalman-tracklets --video --key 2025cave_f1m1
   %(prog)s --get-match --detections --tracklets --key 2025cave_f1m1
         """
     )
@@ -65,7 +68,13 @@ Examples:
     parser.add_argument(
         '--tracklets',
         action='store_true',
-        help='Generate tracklets from detections'
+        help='Generate tracklets from detections (distance-based)'
+    )
+    
+    parser.add_argument(
+        '--kalman-tracklets',
+        action='store_true',
+        help='Generate tracklets using Kalman filtering (smoother paths)'
     )
     
     parser.add_argument(
@@ -168,8 +177,20 @@ Examples:
             tracklet_gen.generate_tracklets()
             logger.info("✓ Tracklets complete")
         
+        # Stage 3 (alt): Generate Kalman tracklets
+        if args.kalman_tracklets:
+            logger.info("Stage 3: Generating Kalman tracklets...")
+            kalman_gen = KalmanTrackletGenerator(
+                match_key=args.key,
+                show_live=args.live,
+                save_video=args.video,
+                force=args.force
+            )
+            kalman_gen.generate_tracklets()
+            logger.info("✓ Kalman tracklets complete")
+        
         # If no stages specified, show help
-        if not any([args.get_match, args.detections, args.tracklets, args.corners]):
+        if not any([args.get_match, args.detections, args.tracklets, args.kalman_tracklets, args.corners]):
             parser.print_help()
             sys.exit(1)
         

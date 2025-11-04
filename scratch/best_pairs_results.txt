@@ -1,0 +1,1208 @@
+BEST TRACKLET PAIR MATCHES
+================================================================================
+
+Filters: top-view + side-view, same color, min 5 frames
+Weights: Movement=0.20, Consistency=0.35, Distance=0.20, Direction=0.25
+Temporal Scaling: 0-30 frames → factor 0.0-1.0
+Final Score = (weighted metrics) × temporal_factor
+
+Rank 1: Pair 355-349
+  Color: blue
+  Views: top + side
+  Overlap: 81 frames (frames 2972-3052)
+  Temporal Factor: 1.0000
+  Movement:    0.9991
+  Consistency: 0.8551
+  Distance:    0.4602
+  Direction:   0.9108
+  Base Score:  0.8188
+  FINAL SCORE: 0.8188
+
+Rank 2: Pair 38-21
+  Color: blue
+  Views: top + side
+  Overlap: 91 frames (frames 512-602)
+  Temporal Factor: 1.0000
+  Movement:    0.9838
+  Consistency: 0.8651
+  Distance:    0.4341
+  Direction:   0.8765
+  Base Score:  0.8055
+  FINAL SCORE: 0.8055
+
+Rank 3: Pair 127-101
+  Color: blue
+  Views: top + side
+  Overlap: 57 frames (frames 1393-1449)
+  Temporal Factor: 1.0000
+  Movement:    0.9873
+  Consistency: 0.8622
+  Distance:    0.4635
+  Direction:   0.8275
+  Base Score:  0.7988
+  FINAL SCORE: 0.7988
+
+Rank 4: Pair 106-101
+  Color: blue
+  Views: top + side
+  Overlap: 29 frames (frames 1208-1236)
+  Temporal Factor: 0.9667
+  Movement:    0.9681
+  Consistency: 0.8421
+  Distance:    0.4622
+  Direction:   0.9817
+  Base Score:  0.8262
+  FINAL SCORE: 0.7987
+
+Rank 5: Pair 196-193
+  Color: red
+  Views: top + side
+  Overlap: 47 frames (frames 1965-2011)
+  Temporal Factor: 1.0000
+  Movement:    0.7854
+  Consistency: 0.8288
+  Distance:    0.6782
+  Direction:   0.7975
+  Base Score:  0.7822
+  FINAL SCORE: 0.7822
+
+Rank 6: Pair 299-286
+  Color: blue
+  Views: top + side
+  Overlap: 33 frames (frames 2632-2663)
+  Temporal Factor: 1.0000
+  Movement:    0.9125
+  Consistency: 0.7710
+  Distance:    0.4987
+  Direction:   0.9097
+  Base Score:  0.7795
+  FINAL SCORE: 0.7795
+
+Rank 7: Pair 295-298
+  Color: red
+  Views: top + side
+  Overlap: 45 frames (frames 2631-2674)
+  Temporal Factor: 1.0000
+  Movement:    0.8365
+  Consistency: 0.8197
+  Distance:    0.6212
+  Direction:   0.7918
+  Base Score:  0.7764
+  FINAL SCORE: 0.7764
+
+Rank 8: Pair 25-21
+  Color: blue
+  Views: top + side
+  Overlap: 84 frames (frames 365-448)
+  Temporal Factor: 1.0000
+  Movement:    0.9825
+  Consistency: 0.7808
+  Distance:    0.4354
+  Direction:   0.8771
+  Base Score:  0.7761
+  FINAL SCORE: 0.7761
+
+Rank 9: Pair 476-471
+  Color: blue
+  Views: top + side
+  Overlap: 102 frames (frames 3921-4022)
+  Temporal Factor: 1.0000
+  Movement:    0.9849
+  Consistency: 0.8222
+  Distance:    0.4695
+  Direction:   0.7492
+  Base Score:  0.7660
+  FINAL SCORE: 0.7660
+
+Rank 10: Pair 422-428
+  Color: red
+  Views: top + side
+  Overlap: 29 frames (frames 3528-3556)
+  Temporal Factor: 0.9667
+  Movement:    0.9077
+  Consistency: 0.7476
+  Distance:    0.6638
+  Direction:   0.8620
+  Base Score:  0.7915
+  FINAL SCORE: 0.7651
+
+Rank 11: Pair 322-336
+  Color: blue
+  Views: top + side
+  Overlap: 43 frames (frames 2873-2915)
+  Temporal Factor: 1.0000
+  Movement:    0.7373
+  Consistency: 0.7650
+  Distance:    0.5759
+  Direction:   0.9347
+  Base Score:  0.7640
+  FINAL SCORE: 0.7640
+
+Rank 12: Pair 267-263
+  Color: blue
+  Views: top + side
+  Overlap: 34 frames (frames 2376-2409)
+  Temporal Factor: 1.0000
+  Movement:    0.9404
+  Consistency: 0.8555
+  Distance:    0.4676
+  Direction:   0.7307
+  Base Score:  0.7637
+  FINAL SCORE: 0.7637
+
+Rank 13: Pair 236-242
+  Color: blue
+  Views: top + side
+  Overlap: 37 frames (frames 2243-2278)
+  Temporal Factor: 1.0000
+  Movement:    0.7954
+  Consistency: 0.7800
+  Distance:    0.6423
+  Direction:   0.7887
+  Base Score:  0.7577
+  FINAL SCORE: 0.7577
+
+Rank 14: Pair 171-158
+  Color: blue
+  Views: top + side
+  Overlap: 86 frames (frames 1817-1902)
+  Temporal Factor: 1.0000
+  Movement:    0.8771
+  Consistency: 0.7270
+  Distance:    0.4495
+  Direction:   0.9443
+  Base Score:  0.7558
+  FINAL SCORE: 0.7558
+
+Rank 15: Pair 477-478
+  Color: blue
+  Views: top + side
+  Overlap: 62 frames (frames 3942-4003)
+  Temporal Factor: 1.0000
+  Movement:    0.9787
+  Consistency: 0.7106
+  Distance:    0.6387
+  Direction:   0.7342
+  Base Score:  0.7557
+  FINAL SCORE: 0.7557
+
+Rank 16: Pair 200-204
+  Color: red
+  Views: top + side
+  Overlap: 45 frames (frames 1997-2040)
+  Temporal Factor: 1.0000
+  Movement:    0.7704
+  Consistency: 0.7336
+  Distance:    0.6153
+  Direction:   0.8549
+  Base Score:  0.7476
+  FINAL SCORE: 0.7476
+
+Rank 17: Pair 302-308
+  Color: blue
+  Views: top + side
+  Overlap: 41 frames (frames 2687-2727)
+  Temporal Factor: 1.0000
+  Movement:    0.8438
+  Consistency: 0.8935
+  Distance:    0.6209
+  Direction:   0.5606
+  Base Score:  0.7458
+  FINAL SCORE: 0.7458
+
+Rank 18: Pair 230-212
+  Color: blue
+  Views: top + side
+  Overlap: 73 frames (frames 2208-2280)
+  Temporal Factor: 1.0000
+  Movement:    0.9291
+  Consistency: 0.7042
+  Distance:    0.4587
+  Direction:   0.8850
+  Base Score:  0.7453
+  FINAL SCORE: 0.7453
+
+Rank 19: Pair 210-224
+  Color: blue
+  Views: top + side
+  Overlap: 94 frames (frames 2176-2269)
+  Temporal Factor: 1.0000
+  Movement:    0.9086
+  Consistency: 0.7639
+  Distance:    0.4928
+  Direction:   0.7737
+  Base Score:  0.7410
+  FINAL SCORE: 0.7410
+
+Rank 20: Pair 448-377
+  Color: blue
+  Views: top + side
+  Overlap: 76 frames (frames 3670-3745)
+  Temporal Factor: 1.0000
+  Movement:    0.8816
+  Consistency: 0.8015
+  Distance:    0.4285
+  Direction:   0.7915
+  Base Score:  0.7404
+  FINAL SCORE: 0.7404
+
+Rank 21: Pair 161-158
+  Color: blue
+  Views: top + side
+  Overlap: 100 frames (frames 1686-1785)
+  Temporal Factor: 1.0000
+  Movement:    0.9724
+  Consistency: 0.6977
+  Distance:    0.4487
+  Direction:   0.8353
+  Base Score:  0.7372
+  FINAL SCORE: 0.7372
+
+Rank 22: Pair 54-49
+  Color: red
+  Views: top + side
+  Overlap: 39 frames (frames 814-852)
+  Temporal Factor: 1.0000
+  Movement:    0.9080
+  Consistency: 0.5980
+  Distance:    0.6818
+  Direction:   0.8272
+  Base Score:  0.7340
+  FINAL SCORE: 0.7340
+
+Rank 23: Pair 322-328
+  Color: blue
+  Views: top + side
+  Overlap: 29 frames (frames 2839-2867)
+  Temporal Factor: 0.9667
+  Movement:    0.8546
+  Consistency: 0.6969
+  Distance:    0.6181
+  Direction:   0.8641
+  Base Score:  0.7545
+  FINAL SCORE: 0.7293
+
+Rank 24: Pair 42-8
+  Color: blue
+  Views: top + side
+  Overlap: 220 frames (frames 583-802)
+  Temporal Factor: 1.0000
+  Movement:    0.9583
+  Consistency: 0.7653
+  Distance:    0.4292
+  Direction:   0.7333
+  Base Score:  0.7287
+  FINAL SCORE: 0.7287
+
+Rank 25: Pair 316-311
+  Color: blue
+  Views: top + side
+  Overlap: 67 frames (frames 2765-2831)
+  Temporal Factor: 1.0000
+  Movement:    0.8583
+  Consistency: 0.7037
+  Distance:    0.4462
+  Direction:   0.8824
+  Base Score:  0.7278
+  FINAL SCORE: 0.7278
+
+Rank 26: Pair 185-179
+  Color: blue
+  Views: top + side
+  Overlap: 69 frames (frames 1909-1977)
+  Temporal Factor: 1.0000
+  Movement:    0.9692
+  Consistency: 0.5993
+  Distance:    0.5608
+  Direction:   0.8441
+  Base Score:  0.7268
+  FINAL SCORE: 0.7268
+
+Rank 27: Pair 384-401
+  Color: blue
+  Views: top + side
+  Overlap: 101 frames (frames 3338-3438)
+  Temporal Factor: 1.0000
+  Movement:    0.7138
+  Consistency: 0.7101
+  Distance:    0.6026
+  Direction:   0.8580
+  Base Score:  0.7263
+  FINAL SCORE: 0.7263
+
+Rank 28: Pair 185-205
+  Color: blue
+  Views: top + side
+  Overlap: 40 frames (frames 2001-2040)
+  Temporal Factor: 1.0000
+  Movement:    0.9396
+  Consistency: 0.5583
+  Distance:    0.6135
+  Direction:   0.8674
+  Base Score:  0.7229
+  FINAL SCORE: 0.7229
+
+Rank 29: Pair 4-7
+  Color: red
+  Views: top + side
+  Overlap: 79 frames (frames 252-329)
+  Temporal Factor: 1.0000
+  Movement:    0.9422
+  Consistency: 0.7397
+  Distance:    0.5726
+  Direction:   0.6325
+  Base Score:  0.7200
+  FINAL SCORE: 0.7200
+
+Rank 30: Pair 389-403
+  Color: blue
+  Views: top + side
+  Overlap: 73 frames (frames 3366-3436)
+  Temporal Factor: 1.0000
+  Movement:    0.8936
+  Consistency: 0.7220
+  Distance:    0.4402
+  Direction:   0.7900
+  Base Score:  0.7169
+  FINAL SCORE: 0.7169
+
+Rank 31: Pair 489-440
+  Color: blue
+  Views: top + side
+  Overlap: 30 frames (frames 4037-4066)
+  Temporal Factor: 1.0000
+  Movement:    0.9187
+  Consistency: 0.6435
+  Distance:    0.4023
+  Direction:   0.8990
+  Base Score:  0.7142
+  FINAL SCORE: 0.7142
+
+Rank 32: Pair 19-8
+  Color: blue
+  Views: top + side
+  Overlap: 35 frames (frames 326-357)
+  Temporal Factor: 1.0000
+  Movement:    0.9356
+  Consistency: 0.5802
+  Distance:    0.4913
+  Direction:   0.8993
+  Base Score:  0.7133
+  FINAL SCORE: 0.7133
+
+Rank 33: Pair 299-313
+  Color: blue
+  Views: top + side
+  Overlap: 31 frames (frames 2755-2784)
+  Temporal Factor: 1.0000
+  Movement:    0.8409
+  Consistency: 0.5935
+  Distance:    0.5964
+  Direction:   0.8699
+  Base Score:  0.7126
+  FINAL SCORE: 0.7126
+
+Rank 34: Pair 76-88
+  Color: red
+  Views: top + side
+  Overlap: 83 frames (frames 1118-1200)
+  Temporal Factor: 1.0000
+  Movement:    0.8784
+  Consistency: 0.7146
+  Distance:    0.6682
+  Direction:   0.6099
+  Base Score:  0.7119
+  FINAL SCORE: 0.7119
+
+Rank 35: Pair 452-440
+  Color: blue
+  Views: top + side
+  Overlap: 92 frames (frames 3685-3776)
+  Temporal Factor: 1.0000
+  Movement:    0.9616
+  Consistency: 0.6087
+  Distance:    0.5031
+  Direction:   0.8128
+  Base Score:  0.7092
+  FINAL SCORE: 0.7092
+
+Rank 36: Pair 247-238
+  Color: red
+  Views: top + side
+  Overlap: 26 frames (frames 2295-2320)
+  Temporal Factor: 0.8667
+  Movement:    0.8799
+  Consistency: 0.8029
+  Distance:    0.6134
+  Direction:   0.9485
+  Base Score:  0.8168
+  FINAL SCORE: 0.7079
+
+Rank 37: Pair 356-362
+  Color: blue
+  Views: top + side
+  Overlap: 123 frames (frames 3011-3133)
+  Temporal Factor: 1.0000
+  Movement:    0.9174
+  Consistency: 0.6408
+  Distance:    0.6522
+  Direction:   0.6785
+  Base Score:  0.7078
+  FINAL SCORE: 0.7078
+
+Rank 38: Pair 498-440
+  Color: blue
+  Views: top + side
+  Overlap: 33 frames (frames 4075-4107)
+  Temporal Factor: 1.0000
+  Movement:    0.6894
+  Consistency: 0.9282
+  Distance:    0.4988
+  Direction:   0.5804
+  Base Score:  0.7076
+  FINAL SCORE: 0.7076
+
+Rank 39: Pair 275-278
+  Color: blue
+  Views: top + side
+  Overlap: 56 frames (frames 2490-2545)
+  Temporal Factor: 1.0000
+  Movement:    0.6924
+  Consistency: 0.7754
+  Distance:    0.5793
+  Direction:   0.7256
+  Base Score:  0.7071
+  FINAL SCORE: 0.7071
+
+Rank 40: Pair 34-8
+  Color: blue
+  Views: top + side
+  Overlap: 97 frames (frames 423-519)
+  Temporal Factor: 1.0000
+  Movement:    0.8657
+  Consistency: 0.6886
+  Distance:    0.5039
+  Direction:   0.7677
+  Base Score:  0.7069
+  FINAL SCORE: 0.7069
+
+Rank 41: Pair 169-174
+  Color: blue
+  Views: top + side
+  Overlap: 70 frames (frames 1833-1902)
+  Temporal Factor: 1.0000
+  Movement:    0.6125
+  Consistency: 0.9240
+  Distance:    0.6463
+  Direction:   0.5218
+  Base Score:  0.7056
+  FINAL SCORE: 0.7056
+
+Rank 42: Pair 29-11
+  Color: red
+  Views: top + side
+  Overlap: 80 frames (frames 405-484)
+  Temporal Factor: 1.0000
+  Movement:    0.9254
+  Consistency: 0.5822
+  Distance:    0.6054
+  Direction:   0.7825
+  Base Score:  0.7055
+  FINAL SCORE: 0.7055
+
+Rank 43: Pair 266-261
+  Color: blue
+  Views: top + side
+  Overlap: 73 frames (frames 2360-2430)
+  Temporal Factor: 1.0000
+  Movement:    0.5903
+  Consistency: 0.7995
+  Distance:    0.5961
+  Direction:   0.7508
+  Base Score:  0.7048
+  FINAL SCORE: 0.7048
+
+Rank 44: Pair 388-392
+  Color: red
+  Views: top + side
+  Overlap: 83 frames (frames 3245-3327)
+  Temporal Factor: 1.0000
+  Movement:    0.6988
+  Consistency: 0.7260
+  Distance:    0.5322
+  Direction:   0.8074
+  Base Score:  0.7022
+  FINAL SCORE: 0.7022
+
+Rank 45: Pair 296-284
+  Color: blue
+  Views: top + side
+  Overlap: 36 frames (frames 2597-2631)
+  Temporal Factor: 1.0000
+  Movement:    0.6177
+  Consistency: 0.8161
+  Distance:    0.4029
+  Direction:   0.8487
+  Base Score:  0.7019
+  FINAL SCORE: 0.7019
+
+Rank 46: Pair 384-391
+  Color: blue
+  Views: top + side
+  Overlap: 26 frames (frames 3241-3266)
+  Temporal Factor: 0.8667
+  Movement:    0.9432
+  Consistency: 0.8773
+  Distance:    0.6911
+  Direction:   0.6959
+  Base Score:  0.8079
+  FINAL SCORE: 0.7002
+
+Rank 47: Pair 364-366
+  Color: red
+  Views: top + side
+  Overlap: 78 frames (frames 3026-3103)
+  Temporal Factor: 1.0000
+  Movement:    0.6519
+  Consistency: 0.9223
+  Distance:    0.5246
+  Direction:   0.5664
+  Base Score:  0.6997
+  FINAL SCORE: 0.6997
+
+Rank 48: Pair 385-375
+  Color: red
+  Views: top + side
+  Overlap: 27 frames (frames 3195-3221)
+  Temporal Factor: 0.9000
+  Movement:    0.8459
+  Consistency: 0.6821
+  Distance:    0.7159
+  Direction:   0.8951
+  Base Score:  0.7749
+  FINAL SCORE: 0.6974
+
+Rank 49: Pair 287-282
+  Color: red
+  Views: top + side
+  Overlap: 203 frames (frames 2546-2747)
+  Temporal Factor: 1.0000
+  Movement:    0.8264
+  Consistency: 0.7338
+  Distance:    0.5383
+  Direction:   0.6674
+  Base Score:  0.6966
+  FINAL SCORE: 0.6966
+
+Rank 50: Pair 301-305
+  Color: blue
+  Views: top + side
+  Overlap: 111 frames (frames 2660-2769)
+  Temporal Factor: 1.0000
+  Movement:    0.8254
+  Consistency: 0.6023
+  Distance:    0.6025
+  Direction:   0.7996
+  Base Score:  0.6963
+  FINAL SCORE: 0.6963
+
+Rank 51: Pair 472-487
+  Color: red
+  Views: top + side
+  Overlap: 29 frames (frames 4020-4048)
+  Temporal Factor: 0.9667
+  Movement:    0.8990
+  Consistency: 0.4993
+  Distance:    0.6471
+  Direction:   0.9372
+  Base Score:  0.7183
+  FINAL SCORE: 0.6943
+
+Rank 52: Pair 296-293
+  Color: blue
+  Views: top + side
+  Overlap: 36 frames (frames 2597-2631)
+  Temporal Factor: 1.0000
+  Movement:    0.7434
+  Consistency: 0.9865
+  Distance:    0.0002
+  Direction:   0.7891
+  Base Score:  0.6913
+  FINAL SCORE: 0.6913
+
+Rank 53: Pair 30-7
+  Color: red
+  Views: top + side
+  Overlap: 92 frames (frames 408-498)
+  Temporal Factor: 1.0000
+  Movement:    0.8853
+  Consistency: 0.5773
+  Distance:    0.7021
+  Direction:   0.6858
+  Base Score:  0.6910
+  FINAL SCORE: 0.6910
+
+Rank 54: Pair 393-377
+  Color: blue
+  Views: top + side
+  Overlap: 121 frames (frames 3256-3371)
+  Temporal Factor: 1.0000
+  Movement:    0.7656
+  Consistency: 0.7476
+  Distance:    0.4344
+  Direction:   0.7538
+  Base Score:  0.6901
+  FINAL SCORE: 0.6901
+
+Rank 55: Pair 472-426
+  Color: red
+  Views: top + side
+  Overlap: 49 frames (frames 3891-3938)
+  Temporal Factor: 1.0000
+  Movement:    0.8448
+  Consistency: 0.7636
+  Distance:    0.5338
+  Direction:   0.5870
+  Base Score:  0.6897
+  FINAL SCORE: 0.6897
+
+Rank 56: Pair 454-417
+  Color: red
+  Views: top + side
+  Overlap: 157 frames (frames 3702-3840)
+  Temporal Factor: 1.0000
+  Movement:    0.8318
+  Consistency: 0.5660
+  Distance:    0.6398
+  Direction:   0.7775
+  Base Score:  0.6868
+  FINAL SCORE: 0.6868
+
+Rank 57: Pair 71-72
+  Color: blue
+  Views: top + side
+  Overlap: 53 frames (frames 971-1023)
+  Temporal Factor: 1.0000
+  Movement:    0.7834
+  Consistency: 0.5264
+  Distance:    0.5989
+  Direction:   0.9036
+  Base Score:  0.6866
+  FINAL SCORE: 0.6866
+
+Rank 58: Pair 190-170
+  Color: red
+  Views: top + side
+  Overlap: 29 frames (frames 1930-1958)
+  Temporal Factor: 0.9667
+  Movement:    0.7448
+  Consistency: 0.6706
+  Distance:    0.5091
+  Direction:   0.8982
+  Base Score:  0.7100
+  FINAL SCORE: 0.6864
+
+Rank 59: Pair 9-8
+  Color: blue
+  Views: top + side
+  Overlap: 53 frames (frames 257-309)
+  Temporal Factor: 1.0000
+  Movement:    0.6186
+  Consistency: 0.9013
+  Distance:    0.5217
+  Direction:   0.5713
+  Base Score:  0.6863
+  FINAL SCORE: 0.6863
+
+Rank 60: Pair 155-150
+  Color: blue
+  Views: top + side
+  Overlap: 95 frames (frames 1616-1709)
+  Temporal Factor: 1.0000
+  Movement:    0.7534
+  Consistency: 0.6751
+  Distance:    0.6331
+  Direction:   0.6900
+  Base Score:  0.6861
+  FINAL SCORE: 0.6861
+
+Rank 61: Pair 411-377
+  Color: blue
+  Views: top + side
+  Overlap: 88 frames (frames 3459-3546)
+  Temporal Factor: 1.0000
+  Movement:    0.7543
+  Consistency: 0.7126
+  Distance:    0.4651
+  Direction:   0.7707
+  Base Score:  0.6860
+  FINAL SCORE: 0.6860
+
+Rank 62: Pair 116-117
+  Color: blue
+  Views: top + side
+  Overlap: 45 frames (frames 1288-1331)
+  Temporal Factor: 1.0000
+  Movement:    0.8985
+  Consistency: 0.4148
+  Distance:    0.6539
+  Direction:   0.9120
+  Base Score:  0.6837
+  FINAL SCORE: 0.6837
+
+Rank 63: Pair 494-487
+  Color: red
+  Views: top + side
+  Overlap: 111 frames (frames 4051-4160)
+  Temporal Factor: 1.0000
+  Movement:    0.9839
+  Consistency: 0.4078
+  Distance:    0.7318
+  Direction:   0.7741
+  Base Score:  0.6794
+  FINAL SCORE: 0.6794
+
+Rank 64: Pair 43-7
+  Color: red
+  Views: top + side
+  Overlap: 80 frames (frames 584-663)
+  Temporal Factor: 1.0000
+  Movement:    0.8155
+  Consistency: 0.6295
+  Distance:    0.7134
+  Direction:   0.6096
+  Base Score:  0.6785
+  FINAL SCORE: 0.6785
+
+Rank 65: Pair 63-61
+  Color: red
+  Views: top + side
+  Overlap: 28 frames (frames 863-889)
+  Temporal Factor: 0.9333
+  Movement:    0.8268
+  Consistency: 0.5884
+  Distance:    0.7147
+  Direction:   0.8412
+  Base Score:  0.7245
+  FINAL SCORE: 0.6762
+
+Rank 66: Pair 214-217
+  Color: blue
+  Views: top + side
+  Overlap: 38 frames (frames 2123-2161)
+  Temporal Factor: 1.0000
+  Movement:    0.8793
+  Consistency: 0.5075
+  Distance:    0.6100
+  Direction:   0.7798
+  Base Score:  0.6704
+  FINAL SCORE: 0.6704
+
+Rank 67: Pair 364-357
+  Color: red
+  Views: top + side
+  Overlap: 81 frames (frames 3016-3096)
+  Temporal Factor: 1.0000
+  Movement:    0.9236
+  Consistency: 0.9567
+  Distance:    0.0234
+  Direction:   0.5779
+  Base Score:  0.6687
+  FINAL SCORE: 0.6687
+
+Rank 68: Pair 316-320
+  Color: blue
+  Views: top + side
+  Overlap: 36 frames (frames 2796-2831)
+  Temporal Factor: 1.0000
+  Movement:    0.5797
+  Consistency: 0.9533
+  Distance:    0.0003
+  Direction:   0.8716
+  Base Score:  0.6676
+  FINAL SCORE: 0.6676
+
+Rank 69: Pair 429-417
+  Color: red
+  Views: top + side
+  Overlap: 162 frames (frames 3534-3695)
+  Temporal Factor: 1.0000
+  Movement:    0.8661
+  Consistency: 0.5735
+  Distance:    0.6640
+  Direction:   0.6414
+  Base Score:  0.6671
+  FINAL SCORE: 0.6671
+
+Rank 70: Pair 110-107
+  Color: red
+  Views: top + side
+  Overlap: 49 frames (frames 1243-1291)
+  Temporal Factor: 1.0000
+  Movement:    0.4535
+  Consistency: 0.7513
+  Distance:    0.6808
+  Direction:   0.7046
+  Base Score:  0.6660
+  FINAL SCORE: 0.6660
+
+Rank 71: Pair 434-426
+  Color: red
+  Views: top + side
+  Overlap: 32 frames (frames 3565-3596)
+  Temporal Factor: 1.0000
+  Movement:    0.9594
+  Consistency: 0.5291
+  Distance:    0.5096
+  Direction:   0.7454
+  Base Score:  0.6653
+  FINAL SCORE: 0.6653
+
+Rank 72: Pair 176-158
+  Color: blue
+  Views: top + side
+  Overlap: 52 frames (frames 1857-1904)
+  Temporal Factor: 1.0000
+  Movement:    0.9462
+  Consistency: 0.8954
+  Distance:    0.0017
+  Direction:   0.6460
+  Base Score:  0.6645
+  FINAL SCORE: 0.6645
+
+Rank 73: Pair 462-469
+  Color: red
+  Views: top + side
+  Overlap: 72 frames (frames 3850-3921)
+  Temporal Factor: 1.0000
+  Movement:    0.8262
+  Consistency: 0.5344
+  Distance:    0.7169
+  Direction:   0.6753
+  Base Score:  0.6645
+  FINAL SCORE: 0.6645
+
+Rank 74: Pair 302-305
+  Color: blue
+  Views: top + side
+  Overlap: 90 frames (frames 2660-2749)
+  Temporal Factor: 1.0000
+  Movement:    0.9506
+  Consistency: 0.9498
+  Distance:    0.0014
+  Direction:   0.5610
+  Base Score:  0.6631
+  FINAL SCORE: 0.6631
+
+Rank 75: Pair 1-8
+  Color: blue
+  Views: top + side
+  Overlap: 52 frames (frames 255-306)
+  Temporal Factor: 1.0000
+  Movement:    0.7022
+  Consistency: 0.9108
+  Distance:    0.4518
+  Direction:   0.4517
+  Base Score:  0.6625
+  FINAL SCORE: 0.6625
+
+Rank 76: Pair 267-224
+  Color: blue
+  Views: top + side
+  Overlap: 30 frames (frames 2376-2405)
+  Temporal Factor: 1.0000
+  Movement:    0.9049
+  Consistency: 0.9009
+  Distance:    0.0912
+  Direction:   0.5727
+  Base Score:  0.6577
+  FINAL SCORE: 0.6577
+
+Rank 77: Pair 501-440
+  Color: blue
+  Views: top + side
+  Overlap: 33 frames (frames 4129-4161)
+  Temporal Factor: 1.0000
+  Movement:    0.9014
+  Consistency: 0.6208
+  Distance:    0.5777
+  Direction:   0.5726
+  Base Score:  0.6562
+  FINAL SCORE: 0.6562
+
+Rank 78: Pair 109-103
+  Color: red
+  Views: top + side
+  Overlap: 36 frames (frames 1229-1263)
+  Temporal Factor: 1.0000
+  Movement:    0.7099
+  Consistency: 0.5563
+  Distance:    0.5752
+  Direction:   0.8146
+  Base Score:  0.6553
+  FINAL SCORE: 0.6553
+
+Rank 79: Pair 160-147
+  Color: blue
+  Views: top + side
+  Overlap: 72 frames (frames 1681-1751)
+  Temporal Factor: 1.0000
+  Movement:    0.8311
+  Consistency: 0.5305
+  Distance:    0.4570
+  Direction:   0.8441
+  Base Score:  0.6543
+  FINAL SCORE: 0.6543
+
+Rank 80: Pair 467-440
+  Color: blue
+  Views: top + side
+  Overlap: 161 frames (frames 3829-3982)
+  Temporal Factor: 1.0000
+  Movement:    0.7500
+  Consistency: 0.6485
+  Distance:    0.4495
+  Direction:   0.7408
+  Base Score:  0.6521
+  FINAL SCORE: 0.6521
+
+Rank 81: Pair 154-170
+  Color: red
+  Views: top + side
+  Overlap: 131 frames (frames 1781-1911)
+  Temporal Factor: 1.0000
+  Movement:    0.8495
+  Consistency: 0.5505
+  Distance:    0.6888
+  Direction:   0.6007
+  Base Score:  0.6505
+  FINAL SCORE: 0.6505
+
+Rank 82: Pair 364-380
+  Color: red
+  Views: top + side
+  Overlap: 68 frames (frames 3111-3169)
+  Temporal Factor: 1.0000
+  Movement:    0.4238
+  Consistency: 0.7516
+  Distance:    0.5474
+  Direction:   0.7721
+  Base Score:  0.6503
+  FINAL SCORE: 0.6503
+
+Rank 83: Pair 321-329
+  Color: red
+  Views: top + side
+  Overlap: 136 frames (frames 2842-2977)
+  Temporal Factor: 1.0000
+  Movement:    0.7292
+  Consistency: 0.5475
+  Distance:    0.6971
+  Direction:   0.6883
+  Base Score:  0.6490
+  FINAL SCORE: 0.6490
+
+Rank 84: Pair 301-286
+  Color: blue
+  Views: top + side
+  Overlap: 27 frames (frames 2638-2663)
+  Temporal Factor: 0.9000
+  Movement:    0.8384
+  Consistency: 0.9504
+  Distance:    0.0003
+  Direction:   0.8819
+  Base Score:  0.7209
+  FINAL SCORE: 0.6488
+
+Rank 85: Pair 491-496
+  Color: blue
+  Views: top + side
+  Overlap: 92 frames (frames 4056-4149)
+  Temporal Factor: 1.0000
+  Movement:    0.5179
+  Consistency: 0.8334
+  Distance:    0.5678
+  Direction:   0.5594
+  Base Score:  0.6487
+  FINAL SCORE: 0.6487
+
+Rank 86: Pair 411-425
+  Color: blue
+  Views: top + side
+  Overlap: 27 frames (frames 3520-3546)
+  Temporal Factor: 0.9000
+  Movement:    0.7103
+  Consistency: 0.9499
+  Distance:    0.0006
+  Direction:   0.9679
+  Base Score:  0.7166
+  FINAL SCORE: 0.6450
+
+Rank 87: Pair 388-375
+  Color: red
+  Views: top + side
+  Overlap: 29 frames (frames 3227-3255)
+  Temporal Factor: 0.9667
+  Movement:    0.9688
+  Consistency: 0.9466
+  Distance:    0.0491
+  Direction:   0.5135
+  Base Score:  0.6633
+  FINAL SCORE: 0.6412
+
+Rank 88: Pair 214-213
+  Color: blue
+  Views: top + side
+  Overlap: 30 frames (frames 2084-2114)
+  Temporal Factor: 1.0000
+  Movement:    0.7688
+  Consistency: 0.6060
+  Distance:    0.5751
+  Direction:   0.6336
+  Base Score:  0.6393
+  FINAL SCORE: 0.6393
+
+Rank 89: Pair 1-13
+  Color: blue
+  Views: top + side
+  Overlap: 27 frames (frames 280-306)
+  Temporal Factor: 0.9000
+  Movement:    0.9246
+  Consistency: 0.8923
+  Distance:    0.2799
+  Direction:   0.6270
+  Base Score:  0.7099
+  FINAL SCORE: 0.6389
+
+Rank 90: Pair 230-242
+  Color: blue
+  Views: top + side
+  Overlap: 38 frames (frames 2243-2280)
+  Temporal Factor: 1.0000
+  Movement:    0.8162
+  Consistency: 0.9172
+  Distance:    0.0001
+  Direction:   0.6165
+  Base Score:  0.6384
+  FINAL SCORE: 0.6384
+
+Rank 91: Pair 371-352
+  Color: blue
+  Views: top + side
+  Overlap: 31 frames (frames 3057-3086)
+  Temporal Factor: 1.0000
+  Movement:    0.6760
+  Consistency: 0.5033
+  Distance:    0.5130
+  Direction:   0.8947
+  Base Score:  0.6376
+  FINAL SCORE: 0.6376
+
+Rank 92: Pair 476-440
+  Color: blue
+  Views: top + side
+  Overlap: 102 frames (frames 3921-4022)
+  Temporal Factor: 1.0000
+  Movement:    0.9414
+  Consistency: 0.8570
+  Distance:    0.0581
+  Direction:   0.5509
+  Base Score:  0.6376
+  FINAL SCORE: 0.6376
+
+Rank 93: Pair 389-401
+  Color: blue
+  Views: top + side
+  Overlap: 101 frames (frames 3338-3436)
+  Temporal Factor: 1.0000
+  Movement:    0.9845
+  Consistency: 0.8936
+  Distance:    0.0003
+  Direction:   0.5023
+  Base Score:  0.6353
+  FINAL SCORE: 0.6353
+
+Rank 94: Pair 222-220
+  Color: red
+  Views: top + side
+  Overlap: 71 frames (frames 2162-2224)
+  Temporal Factor: 1.0000
+  Movement:    0.5091
+  Consistency: 0.7405
+  Distance:    0.5098
+  Direction:   0.6889
+  Base Score:  0.6352
+  FINAL SCORE: 0.6352
+
+Rank 95: Pair 451-426
+  Color: red
+  Views: top + side
+  Overlap: 23 frames (frames 3685-3707)
+  Temporal Factor: 0.7667
+  Movement:    0.8917
+  Consistency: 0.9011
+  Distance:    0.5389
+  Direction:   0.8996
+  Base Score:  0.8264
+  FINAL SCORE: 0.6336
+
+Rank 96: Pair 316-305
+  Color: blue
+  Views: top + side
+  Overlap: 31 frames (frames 2765-2795)
+  Temporal Factor: 1.0000
+  Movement:    0.6214
+  Consistency: 0.9353
+  Distance:    0.0003
+  Direction:   0.7233
+  Base Score:  0.6325
+  FINAL SCORE: 0.6325
+
+Rank 97: Pair 322-311
+  Color: blue
+  Views: top + side
+  Overlap: 26 frames (frames 2822-2847)
+  Temporal Factor: 0.8667
+  Movement:    0.8650
+  Consistency: 0.9452
+  Distance:    0.0010
+  Direction:   0.9019
+  Base Score:  0.7295
+  FINAL SCORE: 0.6322
+
+Rank 98: Pair 113-101
+  Color: blue
+  Views: top + side
+  Overlap: 24 frames (frames 1258-1281)
+  Temporal Factor: 0.8000
+  Movement:    0.9701
+  Consistency: 0.8071
+  Distance:    0.4032
+  Direction:   0.9181
+  Base Score:  0.7867
+  FINAL SCORE: 0.6294
+
+Rank 99: Pair 299-308
+  Color: blue
+  Views: top + side
+  Overlap: 41 frames (frames 2687-2727)
+  Temporal Factor: 1.0000
+  Movement:    0.4604
+  Consistency: 0.9731
+  Distance:    0.1668
+  Direction:   0.6453
+  Base Score:  0.6273
+  FINAL SCORE: 0.6273
+
+Rank 100: Pair 299-305
+  Color: blue
+  Views: top + side
+  Overlap: 126 frames (frames 2660-2784)
+  Temporal Factor: 1.0000
+  Movement:    0.9727
+  Consistency: 0.9331
+  Distance:    0.0003
+  Direction:   0.4153
+  Base Score:  0.6250
+  FINAL SCORE: 0.6250
+
